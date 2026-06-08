@@ -133,7 +133,7 @@ public class SignupActivity extends AppCompatActivity {
                                 finish();
                             }).addOnFailureListener(e -> {
                                 progressDialog.dismiss();
-                                Toast.makeText(SignupActivity.this, "An error occurred!", Toast.LENGTH_SHORT).show();
+                                Toast.makeText(SignupActivity.this, e.getMessage(), Toast.LENGTH_LONG).show();
                             });
                         } else if (isHelper.equals("yes")) {
                             Helper helper = new Helper();
